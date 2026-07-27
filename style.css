@@ -1,0 +1,97 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#00c853,#64dd17,#b2ff59);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background:white;
+    width:360px;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    text-align:center;
+    animation:muncul 1s;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+@keyframes muncul{
+    from{
+        opacity:0;
+        transform:translateY(-50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+#jam{
+    font-size:32px;
+    color:#1565c0;
+    margin:10px 0;
+}
+
+#salam{
+    color:green;
+    font-weight:bold;
+    font-size:20px;
+}
+
+.sekolah{
+    color:#ff5722;
+    font-size:22px;
+}
+
+b{
+    font-size:30px;
+    color:#1565c0;
+}
+
+.alamat{
+    margin-top:15px;
+    font-size:18px;
+    color:#444;
+}
+
+ol{
+    text-align:left;
+    display:inline-block;
+    font-size:18px;
+    color:#d50000;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    background:#2196f3;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:17px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1565c0;
+}
+
+footer{
+    margin-top:20px;
+    color:gray;
+    font-size:14px;
+}
+
+hr{
+    margin:20px 0;
+}
